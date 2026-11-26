@@ -11,7 +11,7 @@ I am a Ph.D. Candidate in Computer Science & Engineering at [Hanyang University]
 
 My research interests include AI security, Cybersecurity, and Natural Language Processing.
 
-## [Selected Publications]
+## [Publications]
 
 <em>
 <span class="venue conference">C</span> Conference &nbsp;&nbsp; <span class="venue journal">J</span> Journal &nbsp;&nbsp; <span class="venue equal">&#42;</span> Equal contribution
