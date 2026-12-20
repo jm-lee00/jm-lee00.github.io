@@ -21,7 +21,7 @@ My research interests include AI security, Cybersecurity, and Natural Language P
 </em>
 
 <span class="venue conference">C</span>
-**Stopping Is Not Refusing: How Users Follow ClickFix Instructions Across the Browser–OS Boundary** [[Paper]]  
+**Stopping Is Not Refusing: How Users Follow ClickFix Instructions Across the Browser–OS Boundary** [Paper - To appear]  
 Jiwon Han, <span class="me">Jungmin Lee</span>, Jiyoun So, Sanghak Oh<sup>&dagger;</sup>, Yeonjoon Lee<sup>&dagger;</sup>  
 *ACM Conference on Human Factors in Computing Systems (CHI)*, 2027
 
