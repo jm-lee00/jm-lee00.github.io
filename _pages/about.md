@@ -23,27 +23,27 @@ My research interests include AI security, Cybersecurity, and Natural Language P
 <span class="venue conference">C</span>
 **Stopping Is Not Refusing: How Users Follow ClickFix Instructions Across the Browser–OS Boundary** [Paper - To appear]  
 Jiwon Han, <span class="me">Jungmin Lee</span>, Jiyoun So, Sanghak Oh<sup>&dagger;</sup>, Yeonjoon Lee<sup>&dagger;</sup>  
-*ACM Conference on Human Factors in Computing Systems (CHI)*, 2027
+<span style="color: #666666; font-weight: bold;">*ACM Conference on Human Factors in Computing Systems (CHI)*, 2027</span>
 
 <span class="venue journal">J</span>
 **Privacy Preserving Network Traffic Generation and Domain Transfer for Data-Scarce IoT Environments** [[Paper]](https://ieeexplore.ieee.org/document/11676115)  
 Minjae Kang<sup>&#42;</sup>, Gunhee Cho<sup>&#42;</sup>, Sungju Yun, Nahyun Kim, <span class="me">Jungmin Lee</span>, and Yeonjoon Lee<sup>&dagger;</sup>  
-*IEEE Internet of Things Journal*, 2026
+<span style="color: #666666; font-weight: bold;">*IEEE Internet of Things Journal*, 2026</span>
 
 <span class="venue conference">C</span>
 **PROMPRINT: Prompt Fingerprinting via First-Token Response for LLM App Cloning Detection** [[Paper]](https://aclanthology.org/2026.acl-long.1052/)  
 <span class="me">Jungmin Lee</span>, Peizhuo Lv, and Yeonjoon Lee<sup>&dagger;</sup>  
-*Annual Meeting of the Association for Computational Linguistics (ACL)*, 2026
+<span style="color: #666666; font-weight: bold;">*Annual Meeting of the Association for Computational Linguistics (ACL)*, 2026</span>
 
 <span class="venue journal">J</span>
 **Enhanced DGA Botnet Domain Detection and Family Classification via N-Gram Analysis and Hellinger Distance** [[Paper]](https://doi.org/10.1016/j.comnet.2025.111415)  
 <span class="me">Jungmin Lee</span>, Sungju Yun, Nahyun Kim, and Yeonjoon Lee<sup>&dagger;</sup>  
-*Computer Networks*, 2025
+<span style="color: #666666; font-weight: bold;">*Computer Networks*, 2025</span>
 
 <span class="venue journal">J</span>
 **Tunnel Enabled Programmable Switches Obfuscate Network Topology to Defend Against Link Flooding Reconnaissance in Software-Defined Networking** [[Paper]](https://doi.org/10.1038/s41598-025-19566-7)  
 Xiang Li, <span class="me">Jungmin Lee</span>, Junggab Son, and Yeonjoon Lee<sup>&dagger;</sup>  
-*Scientific Reports*, 2025
+<span style="color: #666666; font-weight: bold;">*Scientific Reports*, 2025</span>
 
 ## [Patents]
 
