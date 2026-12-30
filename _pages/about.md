@@ -45,7 +45,7 @@ Minjae Kang<sup>&#42;</sup>, Gunhee Cho<sup>&#42;</sup>, Sungju Yun, Nahyun Kim,
 Xiang Li, <span class="me">Jungmin Lee</span>, Junggab Son, and Yeonjoon Lee<sup>&dagger;</sup>  
 <span style="color: #555555; font-weight: bold;">*Scientific Reports*, 2025</span>
 
-## [Patents]
+<!-- ## [Patents]
 
 **Method for Classifying DGA-Based Botnet Domains Using an Ensemble Model**  
    <span class="me">Jungmin Lee</span> and Yeonjoon Lee  
@@ -57,7 +57,7 @@ Xiang Li, <span class="me">Jungmin Lee</span>, Junggab Son, and Yeonjoon Lee<sup
 
 **Transformer-Based Phishing Website Detection Using HTML Tags**  
    Jemin Ahn, <span class="me">Jungmin Lee</span>, and Kyungtae Kang  
-   Korean Patent Application No. 10-2024-0200515, 2024
+   Korean Patent Application No. 10-2024-0200515, 2024 -->
 
 ## [Experience]
 
